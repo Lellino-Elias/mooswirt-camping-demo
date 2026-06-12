@@ -86,7 +86,7 @@ const mooswirt: CampsiteConfig = {
       {
         title: "Stellplätze im Grünen",
         text: "Ebene Wiesenplätze für Zelt, Wohnwagen und Wohnmobil — ruhig gelegen, mit kurzem Weg ans Seeufer.",
-        image: { src: `${IMG}/gallery-47e72a951e.webp`, alt: "Campingwiese mit Wohnwagen und Pavillon im Abendlicht" },
+        image: { src: `${IMG}/gallery-47e72a951e-r2.webp`, alt: "Campingwiese mit Wohnwagen und Pavillon im Abendlicht" },
       },
       {
         title: "Kinderbadesee",
@@ -106,7 +106,7 @@ const mooswirt: CampsiteConfig = {
       {
         title: "Sauna mitbenutzen",
         text: "Sauna, Biosauna und Infrarotkabine des Hauses stehen dir als Campinggast offen — Wellness inklusive.",
-        image: { src: `${IMG}/gallery-6e8396d5f7.webp`, alt: "Finnische Sauna im Wellnessbereich des Landhotels Mooswirt" },
+        image: { src: `${IMG}/gallery-6e8396d5f7-r2.webp`, alt: "Finnische Sauna im Wellnessbereich des Landhotels Mooswirt" },
       },
       {
         title: "Sommer wie Winter",
@@ -164,7 +164,7 @@ const mooswirt: CampsiteConfig = {
     images: [
       { src: `${IMG}/gallery-be3f0b40a4.webp`, alt: "Spiegelglatter Badesee Landl mit Rettungsring im Abendlicht" },
       { src: `${IMG}/gallery-2a7cc17127.webp`, alt: "Frisch angerichteter Fisch mit Salat auf der Terrasse des Mooswirt" },
-      { src: `${IMG}/gallery-f2c9adff88.webp`, alt: "Schlüsselanhänger mit der Aufschrift Gasthof Mooswirt" },
+      { src: `${IMG}/gallery-f2c9adff88-r2.webp`, alt: "Schlüsselanhänger mit der Aufschrift Gasthof Mooswirt" },
       { src: `${IMG}/gallery-2c505d7ad1.webp`, alt: "Landhotel Mooswirt von außen mit blühenden Balkonen" },
     ],
   },
